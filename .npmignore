@@ -1,0 +1,6 @@
+*.tgz
+preview-*.html
+preview-*.png
+shot-*.png
+test-out.txt
+.dsh/

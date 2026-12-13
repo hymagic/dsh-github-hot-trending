@@ -1,0 +1,6 @@
+# dsh-github-hot-trending profile bundle patch
+# name 必须与 package.json 的 name 一致，id 与插件导出的 name 一致。
+- insert:
+    - id: dsh-github-hot-trending
+      name: dsh-github-hot-trending
+      config: {}
